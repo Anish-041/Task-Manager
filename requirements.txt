@@ -1,0 +1,8 @@
+crewai
+streamlit
+openai>=1.0.0
+pydantic
+python-dotenv
+chromadb
+sentence-transformers
+redis
